@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Portfolio — Upendra</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Correct CSS filename -->
+  <link rel="stylesheet" href="./index.css" />
+
+  <!-- Correct JavaScript filename -->
+  <script src="./index.js" defer></script>
+</head>
+
+<body>
+  <div class="portfolio-shell">
+
+    <!-- Header -->
+    <header class="top-bar" aria-label="Primary Header">
+
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span class="brand-name" id="header-name">UPENDRA</span>
+      </div>
+
+      <nav class="top-actions" aria-label="Quick Links">
+
+        <a class="nav-link" href="#project" data-tab-jump="project">
+          Projects
+        </a>
+
+        <a class="nav-link" href="#skills" data-tab-jump="skills">
+          Skills
+        </a>
+
+        <a class="nav-link" href="#education" data-tab-jump="education">
+          Education
+        </a>
+
+        <a
+          class="nav-cta"
+          id="header-email"
+          href="mailto:upendraupesh7@gmail.com"
+        >
+          Contact
+        </a>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          aria-pressed="false"
+          title="Toggle light/dark theme"
+        >
+          <span class="theme-icon" aria-hidden="true">☀</span>
+        </button>
+
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- Profile Section -->
+      <section class="hero-section" aria-label="Profile Overview">
+
+        <div class="card description-card">
+
+          <p class="eyebrow" id="profile-availability">
+            Available for opportunities
+          </p>
+
+          <h1 class="profile-title" id="profile-name">
+            UPENDRA
+          </h1>
+
+          <p class="profile-role" id="profile-role">
+            Full-Stack Web Developer &amp; UI Designer
+          </p>
+
+          <p class="profile-bio" id="profile-bio">
+            I build clean, accessible, and responsive web applications
+            with a focus on thoughtful interfaces and reliable architecture.
+            Passionate about turning complex ideas into simple,
+            intuitive user experiences.
+          </p>
+
+          <div class="hero-meta" id="profile-meta">
+            <span class="meta-pill">📍 Guduvancherry, Chennai</span>
+            <span class="meta-pill">💼 Fresher</span>
+          </div>
+
+          <div class="hero-actions">
+
+            <a
+              class="btn btn-primary"
+              id="btn-contact"
+              href="mailto:upendraupesh7@gmail.com"
+            >
+              Get in Touch
+            </a>
+
+            <a
+              class="btn btn-secondary"
+              id="btn-github"
+              href="https://github.com/upendradillibabu07-sketch"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+
+            <a
+              class="btn btn-secondary"
+              id="btn-linkedin"
+              href="https://www.linkedin.com/in/upendra-d-4447083ba/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+
+          </div>
+        </div>
+
+        <!-- Profile Photo -->
+        <div class="card photo-card">
+
+          <div class="photo-frame" id="photo-frame">
+
+            <img
+              id="profile-photo-img"
+              class="profile-photo-img"
+              alt="Profile photo"
+              hidden
+            />
+
+            <div class="photo-empty" id="photo-placeholder">
+              Profile Photo
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Portfolio Tabs -->
+      <section class="tabs-section" aria-label="Portfolio Sections">
+
+        <div class="tab-bar" role="tablist" aria-label="Portfolio Categories">
+
+          <button
+            type="button"
+            class="tab-btn is-active"
+            role="tab"
+            id="tab-project"
+            aria-selected="true"
+            aria-controls="panel-project"
+            data-tab="project"
+          >
+            <span class="tab-label">Project</span>
+            <span class="tab-count" id="count-project">3</span>
+          </button>
+
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-skills"
+            aria-selected="false"
+            aria-controls="panel-skills"
+            tabindex="-1"
+            data-tab="skills"
+          >
+            <span class="tab-label">Skills</span>
+            <span class="tab-count" id="count-skills">3</span>
+          </button>
+
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-education"
+            aria-selected="false"
+            aria-controls="panel-education"
+            tabindex="-1"
+            data-tab="education"
+          >
+            <span class="tab-label">Education</span>
+            <span class="tab-count" id="count-education">2</span>
+          </button>
+
+        </div>
+
+        <!-- Tab Content -->
+        <div class="card tab-content-box">
+
+          <!-- Projects -->
+          <div
+            class="tab-panel is-active"
+            id="panel-project"
+            role="tabpanel"
+            aria-labelledby="tab-project"
+          >
+
+            <div class="panel-header">
+              <h2>Featured Projects</h2>
+              <p>
+                Selected work showcasing frontend craft,
+                backend APIs, and problem solving.
+              </p>
+            </div>
+
+            <div class="projects-grid" id="projects-container"></div>
+
+          </div>
+
+          <!-- Skills -->
+          <div
+            class="tab-panel"
+            id="panel-skills"
+            role="tabpanel"
+            aria-labelledby="tab-skills"
+            hidden
+          >
+
+            <div class="panel-header">
+              <h2>Technical Skills</h2>
+              <p>
+                Core technologies, frameworks, and tools
+                I work with regularly.
+              </p>
+            </div>
+
+            <div class="skills-grid" id="skills-container"></div>
+
+          </div>
+
+          <!-- Education -->
+          <div
+            class="tab-panel"
+            id="panel-education"
+            role="tabpanel"
+            aria-labelledby="tab-education"
+            hidden
+          >
+
+            <div class="panel-header">
+              <h2>Education &amp; Certifications</h2>
+              <p>
+                Academic background and continuous learning milestones.
+              </p>
+            </div>
+
+            <div class="education-list" id="education-container"></div>
+
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+  </div>
+</body>
+
+</html>
